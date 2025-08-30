@@ -1,0 +1,17 @@
+C:\Users\ms\source\repos\Rental PS\bin\Debug\net8.0-windows\Rental PS.exe
+C:\Users\ms\source\repos\Rental PS\bin\Debug\net8.0-windows\Rental PS.deps.json
+C:\Users\ms\source\repos\Rental PS\bin\Debug\net8.0-windows\Rental PS.runtimeconfig.json
+C:\Users\ms\source\repos\Rental PS\bin\Debug\net8.0-windows\Rental PS.dll
+C:\Users\ms\source\repos\Rental PS\bin\Debug\net8.0-windows\Rental PS.pdb
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental_PS.Form1.resources
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental PS.csproj.GenerateResource.cache
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental PS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental PS.AssemblyInfoInputs.cache
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental PS.AssemblyInfo.cs
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental PS.csproj.CoreCompileInputs.cache
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental PS.dll
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\refint\Rental PS.dll
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental PS.pdb
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental PS.genruntimeconfig.cache
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\ref\Rental PS.dll
+C:\Users\ms\source\repos\Rental PS\obj\Debug\net8.0-windows\Rental_PS.Properties.Resources.resources
